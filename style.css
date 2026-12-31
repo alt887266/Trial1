@@ -3,6 +3,9 @@
   margin: 0px;
   box-sizing: border-box;
 }
+body {
+  background-color: red;
+}
 div {
   width: 350px;
   height: 350px;
