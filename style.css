@@ -1,0 +1,24 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+div {
+  width: 350px;
+  height: 350px;
+  background-color: green;
+  margin: 100px auto;
+}
+.container {
+  width: 350px;
+  height: 350px;
+  background-color: green;
+  margin: 100px auto;
+  border-radius: 50%;
+}
+.rectangle {
+  width: 350px;
+  height: 250px;
+  background-color: green;
+  margin: 100px auto;
+}
